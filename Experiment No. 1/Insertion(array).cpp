@@ -5,7 +5,7 @@ int main() {
     int arr[5]={45,10,,25,34,22};
     int  element=13, position=2;
   
-    for (int i = n; i >= position; i--) {
+    for (int i = 5; i >= position; i--) {
         arr[i] = arr[i - 1];
     }
 
@@ -13,7 +13,7 @@ int main() {
     n++;
 
     cout << "Array after insertion: ";
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i < 5; i++) {
         cout << arr[i] << " ";
     }
 
